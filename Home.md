@@ -1,3 +1,3 @@
 Welcome to the Bayesian-Data-Analysis- wiki!
 # 基本概念
-$x_i$
+$$ \alpha = \beta $$  
